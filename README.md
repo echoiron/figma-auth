@@ -1,6 +1,6 @@
 # Figma MCP 授权工具
 
-[下载 figma-auth.zip](https://github.com/echoiron/figma-auth/releases/latest/download/figma-auth.zip) · [查看版本与校验值](https://github.com/echoiron/figma-auth/releases)
+[下载 figma-auth.zip](https://github.com/echoiron/figma-auth/releases/latest/download/figma-auth.zip) · [查看版本](https://github.com/echoiron/figma-auth/releases)
 
 这是一个独立的第三方工具，用于在本机完成 Figma MCP OAuth 授权，并验证当前账号能否连接 Figma MCP。无需安装 Go 或 Node.js
 
